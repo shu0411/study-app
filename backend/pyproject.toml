@@ -6,13 +6,13 @@ requires-python = ">=3.12,<3.13"
 dependencies = [
     "Django==5.2.16",
     "django-cors-headers==4.9.0",
-    "djangorestframework==3.17.2",
+    "djangorestframework==3.18.2",
     "djangorestframework-simplejwt==5.5.1",
 ]
 
 [dependency-groups]
 dev = [
-    "pylint==4.0.5",
+    "pylint==4.0.9",
     "pytest==9.0.3",
     "pytest-django==4.12.0",
 ]
